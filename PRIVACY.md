@@ -1,10 +1,10 @@
-# PASSDEARTE Gestionale – Privacy Policy
+# Rivesto – Privacy Policy
 
 *Last updated: 16 December 2026*
 
 ## English
 
-PASSDEARTE Gestionale is a desktop inventory tool for second-hand clothing sellers. It is used by the owner of the PASSDEARTE vintage shop and by sellers the owner has invited. Each seller connects only their own eBay account and sees only their own data.
+Rivesto (formerly "PASSDEARTE Gestionale") is a desktop inventory tool for second-hand clothing sellers. It is used by the owner of the PASSDEARTE vintage shop and by sellers the owner has invited. Each seller connects only their own eBay account and sees only their own data.
 
 **What the app reads from eBay.** Only the connected seller's own listings, orders and selling costs: item code (SKU), title, price, sale date, order status (paid, shipped, delivered), eBay fees, advertising and label costs, and the seller's payment, return and shipping policies.
 
@@ -24,7 +24,7 @@ PASSDEARTE Gestionale is a desktop inventory tool for second-hand clothing selle
 
 ## Italiano
 
-PASSDEARTE Gestionale è un programma per il magazzino di chi vende abbigliamento usato. Lo usano il proprietario del negozio vintage PASSDEARTE e i venditori che ha invitato. Ogni venditore collega solo il proprio account eBay e vede solo i propri dati.
+Rivesto (prima "PASSDEARTE Gestionale") è un programma per il magazzino di chi vende abbigliamento usato. Lo usano il proprietario del negozio vintage PASSDEARTE e i venditori che ha invitato. Ogni venditore collega solo il proprio account eBay e vede solo i propri dati.
 
 **Cosa legge da eBay.** Solo annunci, ordini e costi di vendita del venditore collegato: codice del capo (SKU), titolo, prezzo, data di vendita, stato dell'ordine (pagato, spedito, consegnato), commissioni, pubblicità ed etichette, e le sue regole di pagamento, reso e spedizione.
 
