@@ -1,6 +1,6 @@
 # Rivesto – Privacy Policy
 
-*Last updated: 20 December 2026*
+*Last updated: 21 December 2026*
 
 ## English
 
@@ -18,7 +18,7 @@ Rivesto (formerly "PASSDEARTE Gestionale") is a desktop inventory tool for secon
 
 **AI recognition (optional).** If the seller adds their own Google Gemini key, the photos of an item are sent to Google, reduced and without location data, to recognise it and write its texts. On Google's free plan, Google may use them to improve its products. Sellers with an archive code also share what they confirm or correct: item code, label texts, brand, model, period, material, colour, titles, descriptions and their notes. This shared archive is kept on a server run by the PASSDEARTE owner on Cloudflare and is readable by the owner and by the sellers who have a code. It contains no photos and no sales.
 
-**Shared price history (optional).** To estimate prices, sellers with an archive code also share a short record of each item they have for sale or have sold: brand, model, category, department, period, size, condition, colour, country, platforms, asking price, sale price, the dates it went online and was sold, and price cuts. It never contains the purchase cost, the margin, the item code, photos, texts or any data about buyers. It is kept on the same Cloudflare server and is readable by the owner and by the sellers who have a code; entries are removed on request to the PASSDEARTE owner.
+**Shared price history (optional).** To estimate prices, sellers with an archive code also share a short record of each item they have for sale or have sold: brand, model, category, department, period, size, condition, colour, country, platforms, asking price, sale price, the dates it went online and was sold, and price cuts. It never contains the purchase cost, the margin, the item code, photos, texts or any data about buyers. Sales made on eBay are not included: they stay on the seller's computer and are used only for that seller's own estimates. It is kept on the same Cloudflare server and is readable by the owner and by the sellers who have a code; entries are removed on request to the PASSDEARTE owner.
 
 **Access.** eBay access is granted by each seller through eBay's own sign-in and consent page. The app does not read or save the eBay password. Access can be revoked at any time from the eBay account settings ("Third-party app access") or with "Scollega" in the app.
 
@@ -40,7 +40,7 @@ Rivesto (prima "PASSDEARTE Gestionale") è un programma per il magazzino di chi 
 
 **Riconoscimento con AI (facoltativo).** Se il venditore inserisce la propria chiave Google Gemini, le foto di un capo vanno a Google, ridotte e senza posizione, per riconoscerlo e scriverne i testi. Con il piano gratuito Google può usarle per migliorare i suoi prodotti. Chi ha un codice dell'archivio comune condivide anche ciò che conferma o corregge: codice del capo, testi delle etichette, marca, modello, epoca, materiale, colore, titoli, descrizioni e note. L'archivio è su un server del proprietario di PASSDEARTE su Cloudflare e lo leggono il proprietario e i venditori che hanno un codice. Non contiene foto né vendite.
 
-**Storico prezzi comune (facoltativo).** Per stimare i prezzi, chi ha un codice dell'archivio comune condivide anche una scheda breve di ogni capo in vendita o venduto: marca, modello, categoria, reparto, epoca, taglia, condizioni, colore, paese, piattaforme, prezzo chiesto, prezzo di vendita, date di messa online e di vendita, ribassi. Non contiene mai il costo d'acquisto, il margine, il codice del capo, foto, testi o dati degli acquirenti. Sta sullo stesso server su Cloudflare e lo leggono il proprietario e i venditori che hanno un codice; le voci si cancellano chiedendolo al proprietario di PASSDEARTE.
+**Storico prezzi comune (facoltativo).** Per stimare i prezzi, chi ha un codice dell'archivio comune condivide anche una scheda breve di ogni capo in vendita o venduto: marca, modello, categoria, reparto, epoca, taglia, condizioni, colore, paese, piattaforme, prezzo chiesto, prezzo di vendita, date di messa online e di vendita, ribassi. Non contiene mai il costo d'acquisto, il margine, il codice del capo, foto, testi o dati degli acquirenti. Le vendite fatte su eBay non ci sono: restano sul computer del venditore e servono solo alle sue stime. Sta sullo stesso server su Cloudflare e lo leggono il proprietario e i venditori che hanno un codice; le voci si cancellano chiedendolo al proprietario di PASSDEARTE.
 
 **Accesso.** Ogni venditore dà l'accesso con la pagina di accesso e consenso di eBay. L'app non legge e non salva la password di eBay. L'accesso si può revocare in ogni momento dalle impostazioni dell'account eBay ("Accesso app di terze parti") o con "Scollega" nell'app.
 
