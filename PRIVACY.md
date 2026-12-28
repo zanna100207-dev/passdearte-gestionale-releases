@@ -1,6 +1,6 @@
 # Rivesto – Privacy Policy
 
-*Last updated: 21 December 2026*
+*Last updated: 28 December 2026*
 
 ## English
 
@@ -13,6 +13,8 @@ Rivesto (formerly "PASSDEARTE Gestionale") is a desktop inventory tool for secon
 **What the app does not store.** No personal data of buyers or other eBay members is stored: no names, usernames, postal addresses, email addresses or phone numbers.
 
 **Where data is kept.** Sales data and the eBay access are saved on the seller's own computer (the eBay access is encrypted). Sellers who choose to can also keep their sales data in their own private Google spreadsheet. Data is not sold, and it is not shared except as described under "AI recognition" and "Shared price history"; apart from the price history, the PASSDEARTE owner cannot see other sellers' sales or eBay data.
+
+**Google sign-in (optional).** Sellers who keep their data in a Google spreadsheet can connect with "Accedi con Google", on Google's own sign-in page. Rivesto asks for the email address of the account, to show which one is connected, and for access only to the files it creates: it cannot see the rest of the seller's Google Drive. It uses this access to create the seller's spreadsheet, read it and update it. The access and the email address are encrypted and saved only on the seller's computer. The spreadsheet passes directly between that computer and Google, not through a server of the PASSDEARTE owner. The app does not read or save the Google password. "Riporta su questo PC" in the app deletes the access from the computer; it can also be revoked at any time from the Google account (https://myaccount.google.com/connections).
 
 **Connection server.** For invited sellers, eBay sign-in goes through a small server run by the PASSDEARTE owner on Cloudflare. The server passes the eBay access between the seller's computer and eBay. It does not save it, and request logging is turned off.
 
@@ -35,6 +37,8 @@ Rivesto (prima "PASSDEARTE Gestionale") è un programma per il magazzino di chi 
 **Cosa non conserva.** Nessun dato personale degli acquirenti o di altri utenti eBay: niente nomi, nomi utente, indirizzi, email o numeri di telefono.
 
 **Dove restano i dati.** I dati delle vendite e l'accesso a eBay sono salvati sul computer del venditore (l'accesso a eBay è cifrato). Chi vuole può tenere i dati delle vendite anche nel proprio foglio Google privato. I dati non vengono venduti, e non vengono condivisi salvo quanto scritto in "Riconoscimento con AI" e "Storico prezzi comune"; a parte lo storico prezzi, il proprietario di PASSDEARTE non vede le vendite e i dati eBay degli altri venditori.
+
+**Accesso con Google (facoltativo).** Chi tiene i dati in un foglio Google può collegarsi con "Accedi con Google", sulla pagina di accesso di Google. Rivesto chiede l'indirizzo email dell'account, per mostrare quale è collegato, e l'accesso ai soli file che crea lui: non vede il resto del Google Drive del venditore. Usa questo accesso per creare il foglio del venditore, leggerlo e aggiornarlo. L'accesso e l'indirizzo email sono cifrati e salvati solo sul computer del venditore. Il foglio passa direttamente tra quel computer e Google, non da un server del proprietario di PASSDEARTE. L'app non legge e non salva la password di Google. "Riporta su questo PC" nell'app cancella l'accesso dal computer; si può anche revocare in ogni momento dall'account Google (https://myaccount.google.com/connections).
 
 **Server del collegamento.** Per i venditori invitati l'accesso a eBay passa da un piccolo server del proprietario di PASSDEARTE su Cloudflare. Il server fa passare l'accesso tra il computer del venditore ed eBay. Non lo salva, e la registrazione delle richieste è spenta.
 
