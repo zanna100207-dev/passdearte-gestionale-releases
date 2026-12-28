@@ -10,7 +10,9 @@ Rivesto (formerly "PASSDEARTE Gestionale") is a desktop inventory tool for secon
 
 **What the app does on eBay.** At the seller's request it publishes listings. It also changes their price and ends them when the item is sold elsewhere.
 
-**What the app does not store.** No personal data of buyers or other eBay members is stored: no names, usernames, postal addresses, email addresses or phone numbers.
+**What the app does not store.** No personal data of eBay buyers or other eBay members is stored: no names, usernames, postal addresses, email addresses or phone numbers.
+
+**Shipping labels.** Vinted and eBay email the seller a PDF label, which carries the buyer's name and address. If the seller has turned on the Gmail script (it runs in the seller's own Google account), the "Etichetta" button takes that PDF from the seller's own Gmail and opens it for printing. The file is put in a temporary folder, which is emptied when the app closes and again when it starts. For sales made outside eBay, the seller can also add a label bought from another courier: it stays on the seller's computer until the item is marked as shipped, then it is deleted. The app does not extract the buyer's details from labels and does not share them.
 
 **Where data is kept.** Sales data and the eBay access are saved on the seller's own computer (the eBay access is encrypted). Sellers who choose to can also keep their sales data in their own private Google spreadsheet. Data is not sold, and it is not shared except as described under "AI recognition" and "Shared price history"; apart from the price history, the PASSDEARTE owner cannot see other sellers' sales or eBay data.
 
@@ -34,7 +36,9 @@ Rivesto (prima "PASSDEARTE Gestionale") è un programma per il magazzino di chi 
 
 **Cosa fa su eBay.** Pubblica gli annunci quando lo chiede il venditore. Ne cambia anche il prezzo e li chiude quando il capo è venduto altrove.
 
-**Cosa non conserva.** Nessun dato personale degli acquirenti o di altri utenti eBay: niente nomi, nomi utente, indirizzi, email o numeri di telefono.
+**Cosa non conserva.** Nessun dato personale degli acquirenti eBay o di altri utenti eBay: niente nomi, nomi utente, indirizzi, email o numeri di telefono.
+
+**Etichette di spedizione.** Vinted ed eBay mandano al venditore, per email, l'etichetta in PDF, con il nome e l'indirizzo di chi compra. Se il venditore ha attivato lo script Gmail (gira nel suo account Google), il pulsante "Etichetta" prende quel PDF dalla sua Gmail e lo apre per la stampa. Il file passa da una cartella temporanea, svuotata alla chiusura dell'app e di nuovo all'avvio. Per le vendite fatte fuori da eBay il venditore può anche aggiungere l'etichetta comprata da un altro corriere: resta sul suo computer finché il capo non è segnato come spedito, poi viene cancellata. L'app non ricava dalle etichette i dati di chi compra e non li condivide.
 
 **Dove restano i dati.** I dati delle vendite e l'accesso a eBay sono salvati sul computer del venditore (l'accesso a eBay è cifrato). Chi vuole può tenere i dati delle vendite anche nel proprio foglio Google privato. I dati non vengono venduti, e non vengono condivisi salvo quanto scritto in "Riconoscimento con AI" e "Storico prezzi comune"; a parte lo storico prezzi, il proprietario di PASSDEARTE non vede le vendite e i dati eBay degli altri venditori.
 
